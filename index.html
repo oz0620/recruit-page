@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>採用情報 | 東福岡和仁会病院</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Rounded+Mplus+1c:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Rounded Mplus 1c', 'Meiryo UI', 'Yu Gothic', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffaf3;
+      color: #444;
+      overflow-x: hidden;
+    }
+
+    /* ===== ヒーローエリア ===== */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #84c6a1, #6ab7ff);
+      color: white;
+      text-align: center;
+      padding: 90px 20px 120px;
+      overflow: hidden;
+    }
+
+    /* 光の演出（放射状の円グラデーション） */
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0) 70%);
+      opacity: 0.7;
+      z-index: 0;
+    }
+
+    /* 下部の波形装飾 */
+    .hero::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 120px;
+      background: radial-gradient(ellipse at top, #fffaf3 60%, transparent 100%);
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      margin: 0;
+      letter-spacing: 2px;
+      font-weight: 700;
+      z-index: 1;
+      position: relative;
+      text-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-top: 12px;
+      opacity: 0.95;
+      z-index: 1;
+      position: relative;
+    }
+
+    main {
+      max-width: 950px;
+      margin: -60px auto 0;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      padding: 60px 50px;
+      position: relative;
+      z-index: 2;
+    }
+
+    h2 {
+      color: #4aa3a3;
+      border-left: 6px solid #4aa3a3;
+      padding-left: 12px;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    p {
+      line-height: 1.9;
+      font-size: 1.05rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      font-size: 1.05rem;
+    }
+
+    .highlight {
+      background: #f0f9f3;
+      padding: 15px;
+      border-left: 5px solid #7bc47f;
+      border-radius: 6px;
+      margin: 25px 0;
+    }
+
+    .card {
+      background: #fffaf6;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      margin-top: 15px;
+    }
+
+    /* ===== ボタン ===== */
+    .button-area {
+      text-align: center;
+      margin-top: 50px;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(90deg, #7bc47f, #6ab7ff);
+      color: white;
+      text-decoration: none;
+      padding: 16px 35px;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s ease;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    /* ===== QRコード ===== */
+    .qr-code {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .qr-code img {
+      width: 140px;
+      height: 140px;
+      border-radius: 8px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+    }
+    .qr-code p {
+      font-size: 0.9rem;
+      margin-top: 8px;
+      color: #444;
+    }
+
+    /* ===== フッター ===== */
+    footer {
+      text-align: center;
+      color: #6e5a48;
+      font-size: 0.9rem;
+      padding: 30px;
+      background: #fdf6eb;
+      border-top: 1px solid #eadfcc;
+      margin-top: 60px;
+    }
+
+    @media print {
+      .btn, .hero::before, .hero::after { display: none; }
+      body { background: white; }
+      main { box-shadow: none; border: 1px solid #ccc; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- === ヒーローエリア === -->
+  <div class="hero">
+    <h1>東福岡和仁会病院 採用情報</h1>
+    <p>「心をつなぐ医療と介護」— あなたの笑顔が、誰かの力になる。</p>
+  </div>
+
+  <main>
+    <section>
+      <h2>募集職種</h2>
+      <div class="card">
+        <ul>
+          <li>看護師（正職員・パート）</li>
+          <li>介護助手（正職員・パート・未経験者歓迎）</li>
+        </ul>
+        <p>それぞれのライフスタイルに合わせた働き方が可能です。<br>
+        家庭と両立しながら、安心して長く働ける環境を整えています。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>私たちの想い</h2>
+      <div class="card">
+        <p>東福岡和仁会病院は、高齢者の入院・治療・生活支援を中心とした医療を提供しています。<br>
+        穏やかに、心地よく、患者様の「その人らしさ」を大切に支えることが、私たちの使命です。</p>
+
+        <div class="highlight">
+          <strong>やりがい：</strong><br>
+          患者様の「ありがとう」が、何よりの喜び。<br>
+          チームで支え合い、医療と介護のプロとして共に成長できます。
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>勤務条件・待遇</h2>
+      <div class="card">
+        <p>
+           <strong>勤務地：</strong> 東福岡和仁会病院（福岡市東区奈多1-4-1）<br>
+           <strong>時間：</strong> シフト制（勤務パターン多数）<br>
+           <strong>休日：</strong> 週休2日制・年末年始休暇あり<br>
+           <strong>福利厚生：</strong> 社会保険完備、交通費支給、職員食堂あり、研修制度充実
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>応募・お問い合わせ</h2>
+      <div class="card">
+        <p>興味をお持ちの方は、まずはお気軽にご連絡ください。<br>
+        院内見学も随時受付中です。</p>
+        <p><strong>採用担当メール：</strong> <a href="mailto:komatsu@higashifukuoka-wajinkai.jp">komatsu@higashifukuoka-wajinkai.jp</a></p>
+
+        <div class="button-area">
+          <a href="https://higashifukuoka-wajinkai.jp/" target="_blank" class="btn">病院ホームページを見る</a>
+          <br><br>
+          <a href="https://higashifukuoka.eucalia.jp/" target="_blank" class="btn">採用専用ページはこちら</a>
+        </div>
+
+        <div class="qr-code">
+          <img src="採用.png" alt="採用専用ページQRコード">
+          <p>スマホで採用専用ページへアクセス</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 東福岡和仁会病院 | 採用に関するお問い合わせ：092-608-1511（代表）
+  </footer>
+</body>
+</html>
